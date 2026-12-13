@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-accent="terracotta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hansika Thatikonda | CSE (Data Science) &amp; AI Portfolio</title>
+  <meta name="description" content="Portfolio of Hansika Thatikonda — Computer Science (Data Science) undergraduate specializing in Python, SQL, AI/ML, Generative AI (RAG/LLMs), and full-stack web development." />
+  <meta name="theme-color" content="#faf5ef" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hansika Thatikonda | CSE (Data Science) &amp; AI Portfolio" />
+  <meta property="og:description" content="Computer Science (Data Science) undergraduate building AI/ML systems and full-stack web applications." />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hansika Thatikonda | CSE (Data Science) &amp; AI Portfolio" />
+  <meta name="twitter:description" content="Computer Science (Data Science) undergraduate building AI/ML systems and full-stack web applications." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23bd5b32'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23ffffff'%3EHT%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Reading Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Ambient background glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand" aria-label="Hansika Thatikonda home">
+        <span class="brand__mark">HT</span>
+        <span class="brand__text">Hansika<span class="accent">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#credentials" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="accent-toggle"
+          aria-label="Cycle accent color"
+          title="Switch accent color"
+        >
+          <span class="accent-dot" aria-hidden="true"></span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle light or dark theme"
+          title="Toggle theme"
+        >
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="assets/Hansika_Thatikonda_Resume.pdf" download class="btn btn--sm btn--outline desktop-only">
+          Resume PDF
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="top">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech CSE (Data Science) &bull; 2023–2027 &bull; Hyderabad</span>
+          </div>
+
+          <h1 class="hero__title">
+            Hi, I'm <span class="gradient-text">Hansika Thatikonda</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            <span id="typewriter-text" class="mono-highlight">Aspiring Data Science Professional</span><span class="caret" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero__description">
+            Computer Science undergraduate specializing in Data Science with a strong foundation in Python, SQL, AI/ML, and problem-solving—building intelligent AI systems and practical full-stack web applications.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">
+              <span>Explore Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="assets/Hansika_Thatikonda_Resume.pdf" download class="btn btn--secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Portrait & Stats Card -->
+        <aside class="hero__card profile-card card reveal" aria-label="Profile portrait and highlights">
+          <div class="profile-photo-wrap">
+            <img src="assets/profile.jpg" alt="Hansika Thatikonda" class="profile-photo" />
+          </div>
+
+          <div class="profile-card__caption">
+            <h2 class="profile-card__name">Hansika Thatikonda</h2>
+            <p class="profile-card__role">TKR College of Engineering &amp; Technology</p>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-box__value">9.17</span>
+              <span class="stat-box__label">B.Tech CGPA</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 / About Me + 4 Focus Area Symbols -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="card about-card reveal">
+          <p>
+            Hi, I'm <strong>Thatikonda Hansika</strong>, an aspiring Data Science professional and B.Tech student at <strong>TKR College of Engineering &amp; Technology</strong>.
+          </p>
+          <p>
+            I am passionate about exploring data, uncovering meaningful insights, and solving real-world problems through technology. I actively practice problem-solving on platforms like <strong>LeetCode, GeeksforGeeks, CodeChef, and HackerRank</strong>, continuously strengthening my programming and logical thinking skills.
+          </p>
+          <p>
+            Beyond data, I enjoy building web applications, experimenting with AI-powered tools, and exploring how Artificial Intelligence can create smarter solutions. I am always eager to learn new technologies, take on challenges, and turn ideas into practical projects.
+          </p>
+
+          <div class="soft-skills">
+            <h4>Soft Skills</h4>
+            <div class="pill-group">
+              <span class="pill">Teamwork &amp; Collaboration</span>
+              <span class="pill">Time Management</span>
+              <span class="pill">Adaptability</span>
+              <span class="pill">Effective Communication &amp; Storytelling</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Four Focus Areas (2x2 with icons) -->
+        <div class="focus-areas-grid reveal" aria-label="Core focus areas">
+          <article class="card focus-area-card">
+            <div class="focus-area-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+                <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"></path>
+              </svg>
+            </div>
+            <h3>Data Analytics</h3>
+            <p>Exploring data and discovering insights.</p>
+          </article>
+
+          <article class="card focus-area-card">
+            <div class="focus-area-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+                <line x1="14" y1="4" x2="10" y2="20"></line>
+              </svg>
+            </div>
+            <h3>Problem Solving</h3>
+            <p>Python programming and coding challenges.</p>
+          </article>
+
+          <article class="card focus-area-card">
+            <div class="focus-area-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>Building practical web applications.</p>
+          </article>
+
+          <article class="card focus-area-card">
+            <div class="focus-area-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 4a3 3 0 0 0-3 3v1a3 3 0 0 0-2 5.2V15a3 3 0 0 0 3 3h2"></path>
+                <path d="M12 4v16"></path>
+                <path d="M12 8h4a2 2 0 1 0 0-4"></path>
+                <path d="M12 12h6"></path>
+                <path d="M12 16h4a2 2 0 1 1 0 4"></path>
+                <circle cx="18" cy="12" r="1.2"></circle>
+                <circle cx="16" cy="4" r="1.2"></circle>
+                <circle cx="16" cy="20" r="1.2"></circle>
+              </svg>
+            </div>
+            <h3>AI Exploration</h3>
+            <p>Experimenting with AI tools and technologies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Featured Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: NeuroSQL -->
+          <article class="card project-card reveal" data-category="ai">
+            <div class="project-card__top">
+              <span class="project-tag">AI &bull; Generative AI &bull; Databases</span>
+              <span class="project-num">01</span>
+            </div>
+            <a class="project-card__media" href="https://neurosql.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Open NeuroSQL live demo">
+              <img src="assets/projects/neurosql.jpg" alt="NeuroSQL web application interface preview" loading="lazy" />
+            </a>
+            <h3 class="project-card__title">NeuroSQL</h3>
+            <p class="project-card__tagline">Intelligent Database Querying Using Natural Language</p>
+            <p class="project-card__summary">
+              AI-powered database assistant converting natural language questions into SQL queries for MySQL and PostgreSQL via RAG and Multi-LLM orchestration.
+            </p>
+            <div class="pill-group">
+              <span class="pill">Python</span>
+              <span class="pill">RAG</span>
+              <span class="pill">Gemini</span>
+              <span class="pill">MySQL / PostgreSQL</span>
+            </div>
+            <div class="project-card__actions">
+              <button type="button" class="btn btn--sm btn--secondary project-detail-btn" data-project="neurosql">Read Case Study</button>
+              <a href="https://neurosql.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Live Demo &nearr;</a>
+              <a href="https://github.com/Hansika013/NeuroSQL" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--ghost">GitHub &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Project 2: Digital Citizen Time Bank System -->
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-card__top">
+              <span class="project-tag">Deployed &bull; Full-Stack Web</span>
+              <span class="project-num">02</span>
+            </div>
+            <a class="project-card__media" href="https://digital-citizen-time-bank.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Digital Citizen Time Bank live demo">
+              <img src="assets/projects/timebank.jpg" alt="Digital Citizen Time Bank - TimeTogether web application interface preview" loading="lazy" />
+            </a>
+            <h3 class="project-card__title">Digital Citizen Time Bank System</h3>
+            <p class="project-card__tagline">Community Time-Credit Service Exchange Platform</p>
+            <p class="project-card__summary">
+              Community service exchange platform where users earn time credits by offering skills and spend credits when requesting help.
+            </p>
+            <div class="pill-group">
+              <span class="pill">React</span>
+              <span class="pill">TypeScript</span>
+              <span class="pill">Vite</span>
+              <span class="pill">Tailwind CSS</span>
+              <span class="pill">Firebase</span>
+            </div>
+            <div class="project-card__actions">
+              <button type="button" class="btn btn--sm btn--secondary project-detail-btn" data-project="timebank">Read Case Study</button>
+              <a href="https://digital-citizen-time-bank.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Live Demo &nearr;</a>
+              <a href="https://github.com/Hansika013/Digital-citizen-time-bank" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--ghost">GitHub &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Project 3: AI Deepfake Voice Detection -->
+          <article class="card project-card reveal" data-category="ai">
+            <div class="project-card__top">
+              <span class="project-tag">Machine Learning &bull; Audio</span>
+              <span class="project-num">03</span>
+            </div>
+            <h3 class="project-card__title">AI Deepfake Voice Detection</h3>
+            <p class="project-card__tagline">Synthetic vs. Human Speech Classification System</p>
+            <p class="project-card__summary">
+              Machine learning system that detects AI-generated fake voices and distinguishes synthetic speech from genuine human audio.
+            </p>
+            <div class="pill-group">
+              <span class="pill">Python</span>
+              <span class="pill">Librosa</span>
+              <span class="pill">Scikit-learn</span>
+              <span class="pill">Machine Learning</span>
+            </div>
+            <div class="project-card__actions">
+              <button type="button" class="btn btn--sm btn--secondary project-detail-btn" data-project="deepfake">Read Case Study</button>
+            </div>
+          </article>
+
+          <!-- Project 4: Car Rental System -->
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-card__top">
+              <span class="project-tag">Web Application &bull; PHP</span>
+              <span class="project-num">04</span>
+            </div>
+            <h3 class="project-card__title">Car Rental System</h3>
+            <p class="project-card__tagline">Responsive Booking &amp; Fleet Management Portal</p>
+            <p class="project-card__summary">
+              Responsive web portal for booking and managing vehicle rentals, backed by PHP and a structured customer and vehicle database.
+            </p>
+            <div class="pill-group">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">PHP</span>
+              <span class="pill">Database</span>
+            </div>
+            <div class="project-card__actions">
+              <button type="button" class="btn btn--sm btn--secondary project-detail-btn" data-project="carrental">Read Case Study</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">
+              Languages, AI frameworks, web technologies, and CS fundamentals I work with.
+            </p>
+          </div>
+
+          <div class="skill-search-wrap">
+            <input
+              type="search"
+              id="skill-search"
+              class="skill-search"
+              placeholder="Filter skills (e.g., Python, RAG, React)..."
+              aria-label="Filter technical skills"
+            />
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Programming</h3>
+            <p class="skill-card__desc">Core problem-solving, scripting, and relational querying.</p>
+            <div class="pill-group">
+              <span class="pill pill--tech">Python</span>
+              <span class="pill pill--tech">SQL</span>
+              <span class="pill pill--tech">JavaScript</span>
+              <span class="pill pill--tech">TypeScript</span>
+              <span class="pill pill--tech">PHP</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">AI</div>
+            <h3>AI &amp; Generative AI</h3>
+            <p class="skill-card__desc">Multi-LLM orchestration, retrieval pipelines, and audio/NLP ML.</p>
+            <div class="pill-group">
+              <span class="pill pill--tech">Machine Learning</span>
+              <span class="pill pill--tech">NLP</span>
+              <span class="pill pill--tech">Large Language Models (LLMs)</span>
+              <span class="pill pill--tech">Retrieval-Augmented Generation (RAG)</span>
+              <span class="pill pill--tech">Scikit-learn</span>
+              <span class="pill pill--tech">Librosa</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">UI</div>
+            <h3>Web &amp; App Technologies</h3>
+            <p class="skill-card__desc">Responsive interfaces and cloud-backed web applications.</p>
+            <div class="pill-group">
+              <span class="pill pill--tech">HTML</span>
+              <span class="pill pill--tech">CSS</span>
+              <span class="pill pill--tech">React</span>
+              <span class="pill pill--tech">Vite</span>
+              <span class="pill pill--tech">Tailwind CSS</span>
+              <span class="pill pill--tech">Firebase</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">CS</div>
+            <h3>Core CS &amp; Tools</h3>
+            <p class="skill-card__desc">Computer science fundamentals, databases, analytics, and version control.</p>
+            <div class="pill-group">
+              <span class="pill pill--tech">DSA</span>
+              <span class="pill pill--tech">OOP (Python)</span>
+              <span class="pill pill--tech">DBMS</span>
+              <span class="pill pill--tech">Operating Systems</span>
+              <span class="pill pill--tech">Computer Networks</span>
+              <span class="pill pill--tech">Git &amp; GitHub</span>
+              <span class="pill pill--tech">Power BI</span>
+              <span class="pill pill--tech">Excel</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">
+            Academic foundation in Computer Science, Data Science, and mathematics.
+          </p>
+        </div>
+
+        <div class="education-grid reveal">
+          <article class="timeline__item card">
+            <div class="timeline__top">
+              <span class="timeline__date">2023 – 2027</span>
+              <span class="badge badge--accent">CGPA: 9.17</span>
+            </div>
+            <h3>B.Tech in CSE (Data Science)</h3>
+            <p class="timeline__org">TKR College of Engineering and Technology &bull; Hyderabad</p>
+            <p class="timeline__detail">
+              Focused on Data Structures &amp; Algorithms, DBMS, Operating Systems, Computer Networks, Machine Learning, and AI systems.
+            </p>
+          </article>
+
+          <article class="timeline__item card">
+            <div class="timeline__top">
+              <span class="timeline__date">2021 – 2023</span>
+              <span class="badge">98%</span>
+            </div>
+            <h3>Intermediate (12th)</h3>
+            <p class="timeline__org">Sri Chaitanya Junior College &bull; Boduppal</p>
+            <p class="timeline__detail">
+              Strong foundation in Mathematics, Physics, and Chemistry with consistent top academic standing.
+            </p>
+          </article>
+
+          <article class="timeline__item card">
+            <div class="timeline__top">
+              <span class="timeline__date">2020 – 2021</span>
+              <span class="badge">100%</span>
+            </div>
+            <h3>SSC (10th)</h3>
+            <p class="timeline__org">SRM High School &bull; Kodad</p>
+            <p class="timeline__detail">
+              Completed secondary schooling with a 100% score and academic distinction.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Certifications & Achievements -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Certifications &amp; Achievements</h2>
+          <p class="section-subtitle">
+            Industry credentials, verified certificates, hackathons, and academic honors.
+          </p>
+        </div>
+
+        <div class="credentials-stack">
+          <div class="reveal">
+            <h3 class="sub-heading">Certifications</h3>
+            <div class="cert-grid cert-grid--gallery" id="cert-grid">
+              <article class="card cert-card">
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">ServiceNow &bull; CMDB &amp; CSDM &bull; June 2026</span>
+                  <h4>Certified Implementation Specialist – Data Foundations</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/servicenow-data-foundations.jpg"
+                    data-cert-title="Certified Implementation Specialist – Data Foundations"
+                    data-cert-issuer="ServiceNow • CMDB &amp; CSDM • June 2026"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card">
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">NPTEL &bull; IIT Kharagpur &bull; Jul–Oct 2026</span>
+                  <h4>Cloud Computing (Elite &bull; Top 5% &bull; 90%)</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/nptel-cloud-computing.jpg"
+                    data-cert-title="Cloud Computing (Elite • Top 5% • 90%)"
+                    data-cert-issuer="NPTEL • IIT Kharagpur • Jul–Oct 2026"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card">
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">HackerRank &bull; August 2026</span>
+                  <h4>Python (Basic) Skills Certification</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/hackerrank-python.jpg"
+                    data-cert-title="Python (Basic) Skills Certification"
+                    data-cert-issuer="HackerRank • August 2026"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card">
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">Infosys Springboard &bull; Jul–Sep 2026</span>
+                  <h4>Pragati: Path to Future (Cohort 9)</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/infosys-pragati-cohort9.jpg"
+                    data-cert-title="Pragati: Path to Future (Cohort 9)"
+                    data-cert-issuer="Infosys Springboard • Jul–Sep 2026"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card">
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">Innomatics Research Labs &bull; 5-Day Crash Course &bull; 2025</span>
+                  <h4>Data Analysis with Python</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/data-analysis-python.jpg"
+                    data-cert-title="Data Analysis with Python"
+                    data-cert-issuer="Innomatics Research Labs • 5-Day Crash Course • 2025"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card">
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">TKR Group of Institutions &bull; 2024–25</span>
+                  <h4>Certificate of Merit – Academic Excellence</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/certificate-of-merit.jpg"
+                    data-cert-title="Certificate of Merit – Academic Excellence"
+                    data-cert-issuer="TKR Group of Institutions • 2024–25"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card cert-card--extra" hidden>
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">TKR CET &bull; Brainovision &bull; 2025</span>
+                  <h4>Application Development with AI &amp; Essential Skills</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/application-development-ai.jpg"
+                    data-cert-title="Application Development with AI &amp; Essential Skills"
+                    data-cert-issuer="TKR CET • Brainovision • 2025"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card cert-card--extra" hidden>
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">TKR College of Engineering &amp; Technology &bull; Apr 2026</span>
+                  <h4>SPARKEXPO-26 – Project Expo</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/spark-expo-26.jpg"
+                    data-cert-title="SPARKEXPO-26 – Project Expo"
+                    data-cert-issuer="TKR College of Engineering &amp; Technology • Apr 2026"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card cert-card--extra" hidden>
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">TKR College of Engineering &amp; Technology &bull; Feb 2026</span>
+                  <h4>IEEE Hack Conquest 2.0</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/ieee-hackathon.jpg"
+                    data-cert-title="IEEE Hack Conquest 2.0"
+                    data-cert-issuer="TKR College of Engineering &amp; Technology • Feb 2026"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card cert-card--extra" hidden>
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">JNTUH UCESTH &bull; National Symposium &bull; 2024</span>
+                  <h4>GENOS’24 – Trivia Quiz</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/genos24-trivia-quiz.jpg"
+                    data-cert-title="GENOS’24 – Trivia Quiz"
+                    data-cert-issuer="JNTUH UCESTH • National Symposium • 2024"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card cert-card--extra" hidden>
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">TKR College of Engineering &amp; Technology &bull; 2024</span>
+                  <h4>National Science Day – Elocution</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/national-science-day-elocution.jpg"
+                    data-cert-title="National Science Day – Elocution"
+                    data-cert-issuer="TKR College of Engineering &amp; Technology • 2024"
+                  >View Certificate</button>
+                </div>
+              </article>
+
+              <article class="card cert-card cert-card--extra" hidden>
+                <div class="cert-card__content">
+                  <span class="cert-card__issuer">CSE (Data Science) Department &bull; 2024</span>
+                  <h4>AVINYOTSAV-2024</h4>
+                </div>
+                <div class="cert-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn--sm btn--outline cert-view-btn"
+                    data-cert-src="assets/certificates/avinyotsav-2024.jpg"
+                    data-cert-title="AVINYOTSAV-2024"
+                    data-cert-issuer="CSE (Data Science) Department • 2024"
+                  >View Certificate</button>
+                </div>
+              </article>
+            </div>
+            <div class="cert-toggle-wrap">
+              <button type="button" class="btn btn--sm btn--secondary" id="cert-toggle-btn" aria-expanded="false">
+                Show All 12 Certificates
+              </button>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="sub-heading">Achievements &amp; Participation</h3>
+            <div class="achievement-list achievement-list--grid">
+              <article class="card achievement-card">
+                <div class="achievement-card__badge">Expo</div>
+                <div>
+                  <h4>Project Expo (SPARKEXPO-26)</h4>
+                  <p>Presented project ideas at SPARKEXPO-26 (Apr 1, 2026) and engaged with participants, strengthening communication, presentation, and interpersonal skills.</p>
+                  <button
+                    type="button"
+                    class="achievement-card__link cert-view-btn"
+                    data-cert-src="assets/certificates/spark-expo-26.jpg"
+                    data-cert-title="SPARKEXPO-26 – Project Expo"
+                    data-cert-issuer="TKR College of Engineering &amp; Technology • Apr 2026"
+                  >View Certificate &rarr;</button>
+                </div>
+              </article>
+
+              <article class="card achievement-card">
+                <div class="achievement-card__badge">IEEE</div>
+                <div>
+                  <h4>IEEE Hackathon (Hack Conquest 2.0)</h4>
+                  <p>Participated in the IEEE Hack Conquest 2.0 National Level Hackathon organized by IEEE Student Branch, TKRCET (Feb 27–28, 2026).</p>
+                  <button
+                    type="button"
+                    class="achievement-card__link cert-view-btn"
+                    data-cert-src="assets/certificates/ieee-hackathon.jpg"
+                    data-cert-title="IEEE Hack Conquest 2.0"
+                    data-cert-issuer="TKR College of Engineering &amp; Technology • Feb 2026"
+                  >View Certificate &rarr;</button>
+                </div>
+              </article>
+
+              <article class="card achievement-card">
+                <div class="achievement-card__badge">IBM</div>
+                <div>
+                  <h4>IBM Hackathon</h4>
+                  <p>Gained hands-on exposure to collaborative problem-solving and building innovative technical solutions under time constraints.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Open to internships, collaborative projects, and software / data science opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info reveal">
+            <h3>Direct Contact</h3>
+            <p class="contact-info__lead">
+              Every connection is an opportunity to learn, grow, and create something impactful. Looking forward to building what's next!
+            </p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="contact-item__label">Email</span>
+                <div class="contact-item__value-row">
+                  <a href="mailto:thatikondahansika@gmail.com">thatikondahansika@gmail.com</a>
+                  <button type="button" class="btn-inline copy-email-btn" data-email="thatikondahansika@gmail.com">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__label">GitHub</span>
+                <a href="https://github.com/Hansika013" target="_blank" rel="noopener noreferrer">github.com/Hansika013</a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/hansika-thatikonda-0b4462318" target="_blank" rel="noopener noreferrer">linkedin.com/in/hansika-thatikonda-0b4462318</a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__label">Coding Profiles</span>
+                <div class="coding-links">
+                  <a href="https://leetcode.com/u/Thatikonda_Hansika/" target="_blank" rel="noopener noreferrer">LeetCode &nearr;</a>
+                  <a href="https://www.geeksforgeeks.org/profile/thatikond69a0" target="_blank" rel="noopener noreferrer">GeeksforGeeks &nearr;</a>
+                  <a href="https://www.codechef.com/users/hansika013" target="_blank" rel="noopener noreferrer">CodeChef &nearr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contact-form" novalidate>
+            <h3>Send a Quick Message</h3>
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="e.g., Alex Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Your Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="alex@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Hansika, I'd like to connect regarding..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="contact-submit-btn">Send Message</button>
+            <p class="form-status" id="contact-status" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Hansika Thatikonda.</p>
+      <div class="footer__links">
+        <a href="#top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel card">
+      <button type="button" class="modal__close icon-btn" id="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <span class="project-tag" id="modal-category"></span>
+      <h3 class="modal__title" id="modal-title"></h3>
+      <p class="modal__tagline" id="modal-tagline"></p>
+
+      <div class="modal__media" id="modal-media" hidden>
+        <img id="modal-image" src="" alt="" />
+      </div>
+
+      <div class="case-study-grid">
+        <div class="case-block">
+          <h4>Problem</h4>
+          <p id="modal-problem"></p>
+        </div>
+        <div class="case-block">
+          <h4>Architecture &amp; Flow</h4>
+          <p id="modal-architecture"></p>
+        </div>
+      </div>
+
+      <h4 class="case-bullets-heading">Key Implementation</h4>
+      <ul class="modal__bullets" id="modal-bullets"></ul>
+      <div class="pill-group" id="modal-tags"></div>
+      <div class="modal__footer">
+        <a href="https://digital-citizen-time-bank.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--primary" id="modal-live-link" hidden>Live Demo &nearr;</a>
+        <a href="https://github.com/Hansika013" target="_blank" rel="noopener noreferrer" class="btn btn--secondary" id="modal-github-link" hidden>View on GitHub &nearr;</a>
+        <button type="button" class="btn btn--ghost" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certificate Viewer Modal -->
+  <div class="modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="modal__backdrop" data-close-cert-modal></div>
+    <div class="modal__panel modal__panel--cert card">
+      <button type="button" class="modal__close icon-btn" id="cert-modal-close" aria-label="Close certificate preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <span class="project-tag" id="cert-modal-issuer"></span>
+      <h3 class="modal__title" id="cert-modal-title"></h3>
+      <div class="cert-modal__frame">
+        <img id="cert-modal-image" src="" alt="" />
+      </div>
+      <div class="modal__footer">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary" id="cert-modal-open-link">Open Full Image &nearr;</a>
+        <button type="button" class="btn btn--ghost" data-close-cert-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
